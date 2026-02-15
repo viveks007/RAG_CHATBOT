@@ -1,0 +1,452 @@
+[
+  {
+    "id": 0,
+    "source": "field_note_001.txt",
+    "text": "Field Note | 2024-11-03\nCountry: Azuria | Region: East\nDistrict: D114 (D-114)\nPartner: SunBuild Initiative\nIntervention: Water Storage & Distribution (Standard) [I08]\n\nSummary: Partner check-in completed. Severity rating (1–5): 4.\n\nKey observations:\n- disbursement to the implementing partner is delayed. Estimated schedule impact: ~11 weeks.\n- Budget note: indicative cost pressure of ~14.4% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Align disbursement schedule; establish contingency buffer; accelerate approvals workflow.\n\nNext steps:\n- Confirm revised workplan and milestones in writing."
+  },
+  {
+    "id": 1,
+    "source": "field_note_002.txt",
+    "text": "Field Note | 2024-07-28\nCountry: Belvaria | Region: West\nDistrict: D013 (D-013)\nPartner: InfraTrust Consortium\nIntervention: River Embankment Reinforcement (Standard) [I02]\n\nSummary: Partner check-in completed. Severity rating (1–5): 3.\n\nKey observations:\n- partner team is understaffed and reporting is delayed. Estimated schedule impact: ~5 weeks.\n- Budget note: indicative cost pressure of ~9.6% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Add surge staffing; provide technical assistance; tighten reporting cadence.\n\nNext steps:\n- Schedule joint review with district authorities and partner."
+  },
+  {
+    "id": 2,
+    "source": "field_note_003.txt",
+    "text": "Field Note | 2024-08-11\nCountry: Belvaria | Region: East\nDistrict: D009 (D-009)\nPartner: SunBuild Initiative\nIntervention: Community Response Training (Enhanced) [I09]\n\nSummary: Partner check-in completed. Severity rating (1–5): 5.\n\nKey observations:\n- a heatwave reduced labor productivity and shifted work hours. Estimated schedule impact: ~11 weeks.\n- Budget note: indicative cost pressure of ~19.5% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Build seasonal buffers; protect materials; adjust workplans to heat/flood calendars.\n\nNext steps:\n- Collect missing GPS-tagged photos and baseline survey forms."
+  },
+  {
+    "id": 3,
+    "source": "field_note_004.txt",
+    "text": "Field Note | 2024-04-21\nCountry: Azuria | Region: South\nDistrict: D079 (D-079)\nPartner: Delta Engineering\nIntervention: Water Storage & Distribution (Standard) [I08]\n\nSummary: Partner check-in completed. Severity rating (1–5): 4.\n\nKey observations:\n- right-of-way approvals are incomplete for the planned alignment. Estimated schedule impact: ~7 weeks.\n- Budget note: indicative cost pressure of ~13.1% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Provide compliance support; maintain regulator touchpoints; prepare alternate alignments.\n\nNext steps:\n- Escalate key bottlenecks to the national steering committee."
+  },
+  {
+    "id": 4,
+    "source": "field_note_005.txt",
+    "text": "Field Note | 2023-06-11\nCountry: Belvaria | Region: North\nDistrict: D095 (D-095)\nPartner: RapidRelief Local\nIntervention: Watershed Reforestation (Basic) [I04]\n\nSummary: Partner check-in completed. Severity rating (1–5): 3.\n\nKey observations:\n- local leaders requested changes to design, delaying mobilization. Estimated schedule impact: ~5 weeks.\n- Budget note: indicative cost pressure of ~13.1% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Run targeted engagement; incorporate feedback; use trusted community intermediaries.\n\nNext steps:\n- Escalate key bottlenecks to the national steering committee."
+  },
+  {
+    "id": 5,
+    "source": "field_note_006.txt",
+    "text": "Field Note | 2024-11-24\nCountry: Belvaria | Region: East\nDistrict: D109 (D-109)\nPartner: CommunityFirst\nIntervention: Flood Shelter Retrofit (Enhanced) [I03]\n\nSummary: Partner check-in completed. Severity rating (1–5): 2.\n\nContext note: Heavy rainfall events have become more disruptive this season, increasing site access issues.\n\nKey observations:\n- flooding disrupted access roads and halted work for several days. Estimated schedule impact: ~4 weeks.\n- Budget note: indicative cost pressure of ~6.1% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Build seasonal buffers; protect materials; adjust workplans to heat/flood calendars.\n\nNext steps:\n- Escalate key bottlenecks to the national steering committee."
+  },
+  {
+    "id": 6,
+    "source": "field_note_007.txt",
+    "text": "Field Note | 2023-10-15\nCountry: Azuria | Region: South\nDistrict: D022 (D-022)\nPartner: CivicResilience NGO\nIntervention: Heat-Resilient Roofing Subsidy (Basic) [I10]\n\nSummary: Partner check-in completed. Severity rating (1–5): 2.\n\nKey observations:\n- field engineers require additional technical support. Estimated schedule impact: ~6 weeks.\n- transport disruptions are impacting delivery schedules.\n- Budget note: indicative cost pressure of ~6.3% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Add surge staffing; provide technical assistance; tighten reporting cadence.\n- Diversify suppliers; lock in critical items early; use regional procurement hubs.\n\nNext steps:\n- Confirm revised workplan and milestones in writing."
+  },
+  {
+    "id": 7,
+    "source": "field_note_008.txt",
+    "text": "Field Note | 2024-12-08\nCountry: Cordania | Region: West\nDistrict: D012 (D-012)\nPartner: RapidRelief Local\nIntervention: River Embankment Reinforcement (Standard) [I02]\n\nSummary: Partner check-in completed. Severity rating (1–5): 3.\n\nKey observations:\n- community meetings revealed resistance to the proposed site. Estimated schedule impact: ~5 weeks.\n- Budget note: indicative cost pressure of ~4.1% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Run targeted engagement; incorporate feedback; use trusted community intermediaries.\n\nNext steps:\n- Schedule joint review with district authorities and partner."
+  },
+  {
+    "id": 8,
+    "source": "field_note_009.txt",
+    "text": "Field Note | 2023-01-01\nCountry: Belvaria | Region: South\nDistrict: D003 (D-003)\nPartner: RapidRelief Local\nIntervention: Green Infrastructure (Urban) (Basic) [I07]\n\nSummary: Partner check-in completed. Severity rating (1–5): 4.\n\nKey observations:\n- community members reported informal payment requests. Estimated schedule impact: ~9 weeks.\n- Budget note: indicative cost pressure of ~18.1% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Strengthen controls; run spot checks; implement hotline and independent verification.\n\nNext steps:\n- Collect missing GPS-tagged photos and baseline survey forms."
+  },
+  {
+    "id": 9,
+    "source": "field_note_010.txt",
+    "text": "Field Note | 2024-04-28\nCountry: Belvaria | Region: North\nDistrict: D051 (D-051)\nPartner: SunBuild Initiative\nIntervention: Drainage Rehabilitation (Basic) [I13]\n\nSummary: Partner check-in completed. Severity rating (1–5): 3.\n\nKey observations:\n- a heatwave reduced labor productivity and shifted work hours. Estimated schedule impact: ~5 weeks.\n- Budget note: indicative cost pressure of ~12.9% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Build seasonal buffers; protect materials; adjust workplans to heat/flood calendars.\n\nNext steps:\n- Confirm revised workplan and milestones in writing."
+  },
+  {
+    "id": 10,
+    "source": "field_note_011.txt",
+    "text": "Field Note | 2023-05-21\nCountry: Azuria | Region: South\nDistrict: D052 (D-052)\nPartner: RapidRelief Local\nIntervention: Watershed Reforestation (Basic) [I04]\n\nSummary: Partner check-in completed. Severity rating (1–5): 3.\n\nContext note: Recent heatwaves have been more frequent than last year, affecting work hours and community attendance.\n\nKey observations:\n- community meetings revealed resistance to the proposed site. Estimated schedule impact: ~7 weeks.\n- Budget note: indicative cost pressure of ~7.5% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Run targeted engagement; incorporate feedback; use trusted community intermediaries.\n\nNext steps:\n- Schedule joint review with district authorities and partner."
+  },
+  {
+    "id": 11,
+    "source": "field_note_012.txt",
+    "text": "Field Note | 2024-07-07\nCountry: Cordania | Region: North\nDistrict: D091 (D-091)\nPartner: RapidRelief Local\nIntervention: Watershed Reforestation (Basic) [I16]\n\nSummary: Partner check-in completed. Severity rating (1–5): 2.\n\nKey observations:\n- GPS-tagged photos are missing for several sites. Estimated schedule impact: ~4 weeks.\n- Budget note: indicative cost pressure of ~5.6% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Standardize indicators; audit data capture; implement validation checks.\n\nNext steps:\n- Schedule joint review with district authorities and partner."
+  },
+  {
+    "id": 12,
+    "source": "field_note_013.txt",
+    "text": "Field Note | 2023-09-17\nCountry: Azuria | Region: East\nDistrict: D092 (D-092)\nPartner: CivicResilience NGO\nIntervention: Water Storage & Distribution (Standard) [I08]\n\nSummary: Partner check-in completed. Severity rating (1–5): 4.\n\nContext note: Heavy rainfall events have become more disruptive this season, increasing site access issues.\n\nKey observations:\n- procurement is delayed due to vendor bidding disputes. Estimated schedule impact: ~8 weeks.\n- budget reallocation approvals are pending.\n- Budget note: indicative cost pressure of ~16.8% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Escalate procurement approvals; pre-qualify vendors; use framework contracts where feasible.\n- Align disbursement schedule; establish contingency buffer; accelerate approvals workflow.\n\nNext steps:\n- Schedule joint review with district authorities and partner."
+  },
+  {
+    "id": 13,
+    "source": "field_note_014.txt",
+    "text": "Field Note | 2023-03-26\nCountry: Azuria | Region: West\nDistrict: D084 (D-084)\nPartner: BlueRiver Implementers\nIntervention: Early Warning System Upgrade (Standard) [I17]\n\nSummary: Partner check-in completed. Severity rating (1–5): 3.\n\nKey observations:\n- asset registers do not match delivered quantities. Estimated schedule impact: ~8 weeks.\n- community meetings revealed resistance to the proposed site.\n- Budget note: indicative cost pressure of ~16.7% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Strengthen controls; run spot checks; implement hotline and independent verification.\n- Run targeted engagement; incorporate feedback; use trusted community intermediaries.\n\nNext steps:\n- Confirm revised workplan and milestones in writing."
+  },
+  {
+    "id": 14,
+    "source": "field_note_015.txt",
+    "text": "Field Note | 2024-11-10\nCountry: Azuria | Region: North\nDistrict: D048 (D-048)\nPartner: Delta Engineering\nIntervention: Water Storage & Distribution (Standard) [I08]\n\nSummary: Partner check-in completed. Severity rating (1–5): 2.\n\nContext note: Recent heatwaves have been more frequent than last year, affecting work hours and community attendance.\n\nKey observations:\n- participation in training sessions is lower than expected. Estimated schedule impact: ~4 weeks.\n- right-of-way approvals are incomplete for the planned alignment.\n- Note: partner also reported 'no material delays' this month, which conflicts with the observed status.\n- Budget note: indicative cost pressure of ~11.8% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Run targeted engagement; incorporate feedback; use trusted community intermediaries.\n- Provide compliance support; maintain regulator touchpoints; prepare alternate alignments.\n\nNext steps:\n- Confirm revised workplan and milestones in writing."
+  },
+  {
+    "id": 15,
+    "source": "field_note_016.txt",
+    "text": "Field Note | 2023-09-03\nCountry: Azuria | Region: South\nDistrict: D043 (D-043)\nPartner: Delta Engineering\nIntervention: Early Warning System Upgrade (Standard) [I17]\n\nSummary: Partner check-in completed. Severity rating (1–5): 4.\n\nContext note: Heavy rainfall events have become more disruptive this season, increasing site access issues.\n\nKey observations:\n- community members reported informal payment requests. Estimated schedule impact: ~7 weeks.\n- Budget note: indicative cost pressure of ~21.1% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Strengthen controls; run spot checks; implement hotline and independent verification.\n\nNext steps:\n- Collect missing GPS-tagged photos and baseline survey forms."
+  },
+  {
+    "id": 16,
+    "source": "field_note_017.txt",
+    "text": "Field Note | 2023-05-21\nCountry: Azuria | Region: West\nDistrict: D017 (D-017)\nPartner: InfraTrust Consortium\nIntervention: Flood Shelter Retrofit (Enhanced) [I15]\n\nSummary: Partner check-in completed. Severity rating (1–5): 1.\n\nContext note: Recent heatwaves have been more frequent than last year, affecting work hours and community attendance.\n\nKey observations:\n- community meetings revealed resistance to the proposed site. Estimated schedule impact: ~4 weeks.\n- Budget note: indicative cost pressure of ~0.0% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Run targeted engagement; incorporate feedback; use trusted community intermediaries.\n\nNext steps:\n- Collect missing GPS-tagged photos and baseline survey forms."
+  },
+  {
+    "id": 17,
+    "source": "field_note_018.txt",
+    "text": "Field Note | 2023-01-08\nCountry: Azuria | Region: South\nDistrict: D070 (D-070)\nPartner: Delta Engineering\nIntervention: Flood Shelter Retrofit (Enhanced) [I03]\n\nSummary: Partner check-in completed. Severity rating (1–5): 5.\n\nKey observations:\n- environmental permitting is pending at the provincial office. Estimated schedule impact: ~11 weeks.\n- Budget note: indicative cost pressure of ~24.8% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Provide compliance support; maintain regulator touchpoints; prepare alternate alignments.\n\nNext steps:\n- Escalate key bottlenecks to the national steering committee."
+  },
+  {
+    "id": 18,
+    "source": "field_note_019.txt",
+    "text": "Field Note | 2023-02-19\nCountry: Cordania | Region: North\nDistrict: D039 (D-039)\nPartner: Delta Engineering\nIntervention: Green Infrastructure (Urban) (Basic) [I07]\n\nSummary: Partner check-in completed. Severity rating (1–5): 4.\n\nKey observations:\n- community meetings revealed resistance to the proposed site. Estimated schedule impact: ~9 weeks.\n- Budget note: indicative cost pressure of ~7.5% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Run targeted engagement; incorporate feedback; use trusted community intermediaries.\n\nNext steps:\n- Schedule joint review with district authorities and partner."
+  },
+  {
+    "id": 19,
+    "source": "field_note_020.txt",
+    "text": "Field Note | 2023-10-01\nCountry: Azuria | Region: West\nDistrict: D040 (D-040)\nPartner: GreenWorks Alliance\nIntervention: Green Infrastructure (Urban) (Basic) [I07]\n\nSummary: Partner check-in completed. Severity rating (1–5): 2.\n\nKey observations:\n- rework was required due to poor drainage gradients. Estimated schedule impact: ~4 weeks.\n- participation in training sessions is lower than expected.\n- Budget note: indicative cost pressure of ~0.4% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Increase QA/QC inspections; enforce hold points; replace non-performing subcontractors.\n- Run targeted engagement; incorporate feedback; use trusted community intermediaries.\n\nNext steps:\n- Confirm revised workplan and milestones in writing."
+  },
+  {
+    "id": 20,
+    "source": "field_note_021.txt",
+    "text": "Field Note | 2024-05-26\nCountry: Belvaria | Region: South\nDistrict: D034 (D-034)\nPartner: GreenWorks Alliance\nIntervention: Early Warning System Upgrade (Standard) [I17]\n\nSummary: Partner check-in completed. Severity rating (1–5): 3.\n\nContext note: Heavy rainfall events have become more disruptive this season, increasing site access issues.\n\nKey observations:\n- community members reported informal payment requests. Estimated schedule impact: ~5 weeks.\n- Budget note: indicative cost pressure of ~7.1% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Strengthen controls; run spot checks; implement hotline and independent verification.\n\nNext steps:\n- Collect missing GPS-tagged photos and baseline survey forms."
+  },
+  {
+    "id": 21,
+    "source": "field_note_022.txt",
+    "text": "Field Note | 2024-06-23\nCountry: Azuria | Region: West\nDistrict: D062 (D-062)\nPartner: SunBuild Initiative\nIntervention: Flood Shelter Retrofit (Enhanced) [I15]\n\nSummary: Partner check-in completed. Severity rating (1–5): 2.\n\nKey observations:\n- budget reallocation approvals are pending. Estimated schedule impact: ~6 weeks.\n- Budget note: indicative cost pressure of ~11.7% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Align disbursement schedule; establish contingency buffer; accelerate approvals workflow.\n\nNext steps:\n- Escalate key bottlenecks to the national steering committee."
+  },
+  {
+    "id": 22,
+    "source": "field_note_023.txt",
+    "text": "Field Note | 2024-06-23\nCountry: Belvaria | Region: East\nDistrict: D009 (D-009)\nPartner: RapidRelief Local\nIntervention: Early Warning System Upgrade (Standard) [I05]\n\nSummary: Partner check-in completed. Severity rating (1–5): 4.\n\nKey observations:\n- rework was required due to poor drainage gradients. Estimated schedule impact: ~8 weeks.\n- Budget note: indicative cost pressure of ~12.5% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Increase QA/QC inspections; enforce hold points; replace non-performing subcontractors.\n\nNext steps:\n- Escalate key bottlenecks to the national steering committee."
+  },
+  {
+    "id": 23,
+    "source": "field_note_024.txt",
+    "text": "Field Note | 2023-04-16\nCountry: Belvaria | Region: Central\nDistrict: D055 (D-055)\nPartner: GreenWorks Alliance\nIntervention: Cooling Centers & Outreach (Standard) [I11]\n\nSummary: Partner check-in completed. Severity rating (1–5): 2.\n\nKey observations:\n- baseline survey coverage is below the minimum threshold. Estimated schedule impact: ~3 weeks.\n- Budget note: indicative cost pressure of ~3.2% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Standardize indicators; audit data capture; implement validation checks.\n\nNext steps:\n- Collect missing GPS-tagged photos and baseline survey forms."
+  },
+  {
+    "id": 24,
+    "source": "field_note_025.txt",
+    "text": "Field Note | 2023-09-17\nCountry: Belvaria | Region: South\nDistrict: D028 (D-028)\nPartner: InfraTrust Consortium\nIntervention: Critical Facility Resilience (Enhanced) [I06]\n\nSummary: Partner check-in completed. Severity rating (1–5): 3.\n\nKey observations:\n- transport disruptions are impacting delivery schedules. Estimated schedule impact: ~5 weeks.\n- cashflow constraints are limiting contractor advance payments.\n- Budget note: indicative cost pressure of ~11.1% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Diversify suppliers; lock in critical items early; use regional procurement hubs.\n- Align disbursement schedule; establish contingency buffer; accelerate approvals workflow.\n\nNext steps:\n- Confirm revised workplan and milestones in writing."
+  },
+  {
+    "id": 25,
+    "source": "field_note_026.txt",
+    "text": "Field Note | 2024-01-21\nCountry: Cordania | Region: West\nDistrict: D016 (D-016)\nPartner: InfraTrust Consortium\nIntervention: Critical Facility Resilience (Enhanced) [I18]\n\nSummary: Partner check-in completed. Severity rating (1–5): 5.\n\nKey observations:\n- critical components are back-ordered with the supplier. Estimated schedule impact: ~9 weeks.\n- field engineers require additional technical support.\n- Budget note: indicative cost pressure of ~19.8% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Diversify suppliers; lock in critical items early; use regional procurement hubs.\n- Add surge staffing; provide technical assistance; tighten reporting cadence.\n\nNext steps:\n- Collect missing GPS-tagged photos and baseline survey forms."
+  },
+  {
+    "id": 26,
+    "source": "field_note_027.txt",
+    "text": "Field Note | 2024-11-17\nCountry: Cordania | Region: Central\nDistrict: D090 (D-090)\nPartner: RapidRelief Local\nIntervention: River Embankment Reinforcement (Standard) [I02]\n\nSummary: Partner check-in completed. Severity rating (1–5): 2.\n\nContext note: Heavy rainfall events have become more disruptive this season, increasing site access issues.\n\nKey observations:\n- local leaders requested changes to design, delaying mobilization. Estimated schedule impact: ~5 weeks.\n- Budget note: indicative cost pressure of ~13.8% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Run targeted engagement; incorporate feedback; use trusted community intermediaries.\n\nNext steps:\n- Collect missing GPS-tagged photos and baseline survey forms."
+  },
+  {
+    "id": 27,
+    "source": "field_note_028.txt",
+    "text": "Field Note | 2023-10-08\nCountry: Belvaria | Region: East\nDistrict: D041 (D-041)\nPartner: HeatSafe Partners\nIntervention: Cooling Centers & Outreach (Standard) [I11]\n\nSummary: Partner check-in completed. Severity rating (1–5): 5.\n\nContext note: Heavy rainfall events have become more disruptive this season, increasing site access issues.\n\nKey observations:\n- procurement is delayed due to vendor bidding disputes. Estimated schedule impact: ~9 weeks.\n- Budget note: indicative cost pressure of ~12.5% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Escalate procurement approvals; pre-qualify vendors; use framework contracts where feasible.\n\nNext steps:\n- Collect missing GPS-tagged photos and baseline survey forms."
+  },
+  {
+    "id": 28,
+    "source": "field_note_029.txt",
+    "text": "Field Note | 2024-05-12\nCountry: Belvaria | Region: North\nDistrict: D056 (D-056)\nPartner: Delta Engineering\nIntervention: Early Warning System Upgrade (Standard) [I05]\n\nSummary: Partner check-in completed. Severity rating (1–5): 2.\n\nKey observations:\n- tender had to be re-issued after insufficient bids. Estimated schedule impact: ~3 weeks.\n- Budget note: indicative cost pressure of ~4.5% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Escalate procurement approvals; pre-qualify vendors; use framework contracts where feasible.\n\nNext steps:\n- Schedule joint review with district authorities and partner."
+  },
+  {
+    "id": 29,
+    "source": "field_note_030.txt",
+    "text": "Field Note | 2023-04-16\nCountry: Cordania | Region: North\nDistrict: D039 (D-039)\nPartner: BlueRiver Implementers\nIntervention: Drainage Rehabilitation (Basic) [I13]\n\nSummary: Partner check-in completed. Severity rating (1–5): 4.\n\nContext note: Recent heatwaves have been more frequent than last year, affecting work hours and community attendance.\n\nKey observations:\n- community meetings revealed resistance to the proposed site. Estimated schedule impact: ~7 weeks.\n- rework was required due to poor drainage gradients.\n- Budget note: indicative cost pressure of ~17.9% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Run targeted engagement; incorporate feedback; use trusted community intermediaries.\n- Increase QA/QC inspections; enforce hold points; replace non-performing subcontractors.\n\nNext steps:\n- Confirm revised workplan and milestones in writing."
+  },
+  {
+    "id": 30,
+    "source": "field_note_031.txt",
+    "text": "Field Note | 2023-11-12\nCountry: Belvaria | Region: Central\nDistrict: D089 (D-089)\nPartner: Delta Engineering\nIntervention: Critical Facility Resilience (Enhanced) [I18]\n\nSummary: Partner check-in completed. Severity rating (1–5): 3.\n\nKey observations:\n- budget reallocation approvals are pending. Estimated schedule impact: ~6 weeks.\n- Budget note: indicative cost pressure of ~11.3% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Align disbursement schedule; establish contingency buffer; accelerate approvals workflow.\n\nNext steps:\n- Confirm revised workplan and milestones in writing."
+  },
+  {
+    "id": 31,
+    "source": "field_note_032.txt",
+    "text": "Field Note | 2024-06-02\nCountry: Azuria | Region: South\nDistrict: D106 (D-106)\nPartner: HeatSafe Partners\nIntervention: Drainage Rehabilitation (Basic) [I01]\n\nSummary: Partner check-in completed. Severity rating (1–5): 4.\n\nKey observations:\n- materials delivered were below specification and had to be replaced. Estimated schedule impact: ~9 weeks.\n- Budget note: indicative cost pressure of ~9.9% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Increase QA/QC inspections; enforce hold points; replace non-performing subcontractors.\n\nNext steps:\n- Collect missing GPS-tagged photos and baseline survey forms."
+  },
+  {
+    "id": 32,
+    "source": "field_note_033.txt",
+    "text": "Field Note | 2023-12-10\nCountry: Belvaria | Region: South\nDistrict: D060 (D-060)\nPartner: HydroBuild Co\nIntervention: Flood Shelter Retrofit (Enhanced) [I15]\n\nSummary: Partner check-in completed. Severity rating (1–5): 4.\n\nContext note: Heavy rainfall events have become more disruptive this season, increasing site access issues.\n\nKey observations:\n- community meetings revealed resistance to the proposed site. Estimated schedule impact: ~9 weeks.\n- Budget note: indicative cost pressure of ~11.9% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Run targeted engagement; incorporate feedback; use trusted community intermediaries.\n\nNext steps:\n- Schedule joint review with district authorities and partner."
+  },
+  {
+    "id": 33,
+    "source": "field_note_034.txt",
+    "text": "Field Note | 2023-06-11\nCountry: Cordania | Region: Central\nDistrict: D090 (D-090)\nPartner: Delta Engineering\nIntervention: Flood Shelter Retrofit (Enhanced) [I15]\n\nSummary: Partner check-in completed. Severity rating (1–5): 2.\n\nContext note: Heavy rainfall events have become more disruptive this season, increasing site access issues.\n\nKey observations:\n- participation in training sessions is lower than expected. Estimated schedule impact: ~4 weeks.\n- Budget note: indicative cost pressure of ~9.7% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Run targeted engagement; incorporate feedback; use trusted community intermediaries.\n\nNext steps:\n- Confirm revised workplan and milestones in writing."
+  },
+  {
+    "id": 34,
+    "source": "field_note_035.txt",
+    "text": "Field Note | 2024-09-29\nCountry: Azuria | Region: North\nDistrict: D112 (D-112)\nPartner: InfraTrust Consortium\nIntervention: Watershed Reforestation (Basic) [I16]\n\nSummary: Partner check-in completed. Severity rating (1–5): 2.\n\nContext note: Recent heatwaves have been more frequent than last year, affecting work hours and community attendance.\n\nKey observations:\n- critical components are back-ordered with the supplier. Estimated schedule impact: ~5 weeks.\n- Budget note: indicative cost pressure of ~8.3% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Diversify suppliers; lock in critical items early; use regional procurement hubs.\n\nNext steps:\n- Escalate key bottlenecks to the national steering committee."
+  },
+  {
+    "id": 35,
+    "source": "field_note_036.txt",
+    "text": "Field Note | 2024-12-01\nCountry: Azuria | Region: South\nDistrict: D030 (D-030)\nPartner: HydroBuild Co\nIntervention: River Embankment Reinforcement (Standard) [I14]\n\nSummary: Partner check-in completed. Severity rating (1–5): 3.\n\nContext note: Recent heatwaves have been more frequent than last year, affecting work hours and community attendance.\n\nKey observations:\n- materials delivered were below specification and had to be replaced. Estimated schedule impact: ~6 weeks.\n- tender had to be re-issued after insufficient bids.\n- Budget note: indicative cost pressure of ~8.1% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Increase QA/QC inspections; enforce hold points; replace non-performing subcontractors.\n- Escalate procurement approvals; pre-qualify vendors; use framework contracts where feasible.\n\nNext steps:\n- Confirm revised workplan and milestones in writing."
+  },
+  {
+    "id": 36,
+    "source": "field_note_037.txt",
+    "text": "Field Note | 2024-03-03\nCountry: Cordania | Region: West\nDistrict: D066 (D-066)\nPartner: InfraTrust Consortium\nIntervention: Critical Facility Resilience (Enhanced) [I18]\n\nSummary: Partner check-in completed. Severity rating (1–5): 2.\n\nContext note: Heavy rainfall events have become more disruptive this season, increasing site access issues.\n\nKey observations:\n- local leaders requested changes to design, delaying mobilization. Estimated schedule impact: ~3 weeks.\n- flooding disrupted access roads and halted work for several days.\n- Budget note: indicative cost pressure of ~12.2% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Run targeted engagement; incorporate feedback; use trusted community intermediaries.\n- Build seasonal buffers; protect materials; adjust workplans to heat/flood calendars.\n\nNext steps:\n- Collect missing GPS-tagged photos and baseline survey forms."
+  },
+  {
+    "id": 37,
+    "source": "field_note_038.txt",
+    "text": "Field Note | 2024-07-14\nCountry: Azuria | Region: South\nDistrict: D030 (D-030)\nPartner: InfraTrust Consortium\nIntervention: Reflective Road Surface (Enhanced) [I12]\n\nSummary: Partner check-in completed. Severity rating (1–5): 1.\n\nKey observations:\n- cashflow constraints are limiting contractor advance payments. Estimated schedule impact: ~1 weeks.\n- Budget note: indicative cost pressure of ~5.7% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Align disbursement schedule; establish contingency buffer; accelerate approvals workflow.\n\nNext steps:\n- Confirm revised workplan and milestones in writing."
+  },
+  {
+    "id": 38,
+    "source": "field_note_039.txt",
+    "text": "Field Note | 2024-03-31\nCountry: Azuria | Region: South\nDistrict: D022 (D-022)\nPartner: HydroBuild Co\nIntervention: Flood Shelter Retrofit (Enhanced) [I15]\n\nSummary: Partner check-in completed. Severity rating (1–5): 1.\n\nKey observations:\n- flooding disrupted access roads and halted work for several days. Estimated schedule impact: ~3 weeks.\n- Budget note: indicative cost pressure of ~8.4% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Build seasonal buffers; protect materials; adjust workplans to heat/flood calendars.\n\nNext steps:\n- Collect missing GPS-tagged photos and baseline survey forms."
+  },
+  {
+    "id": 39,
+    "source": "field_note_040.txt",
+    "text": "Field Note | 2024-08-11\nCountry: Belvaria | Region: East\nDistrict: D105 (D-105)\nPartner: Delta Engineering\nIntervention: Reflective Road Surface (Enhanced) [I12]\n\nSummary: Partner check-in completed. Severity rating (1–5): 2.\n\nKey observations:\n- materials delivered were below specification and had to be replaced. Estimated schedule impact: ~5 weeks.\n- procurement is delayed due to vendor bidding disputes.\n- Budget note: indicative cost pressure of ~9.1% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Increase QA/QC inspections; enforce hold points; replace non-performing subcontractors.\n- Escalate procurement approvals; pre-qualify vendors; use framework contracts where feasible.\n\nNext steps:\n- Schedule joint review with district authorities and partner."
+  },
+  {
+    "id": 40,
+    "source": "field_note_041.txt",
+    "text": "Field Note | 2023-07-16\nCountry: Belvaria | Region: North\nDistrict: D049 (D-049)\nPartner: InfraTrust Consortium\nIntervention: River Embankment Reinforcement (Standard) [I02]\n\nSummary: Partner check-in completed. Severity rating (1–5): 2.\n\nKey observations:\n- GPS-tagged photos are missing for several sites. Estimated schedule impact: ~3 weeks.\n- Budget note: indicative cost pressure of ~0.0% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Standardize indicators; audit data capture; implement validation checks.\n\nNext steps:\n- Escalate key bottlenecks to the national steering committee."
+  },
+  {
+    "id": 41,
+    "source": "field_note_042.txt",
+    "text": "Field Note | 2023-11-19\nCountry: Cordania | Region: South\nDistrict: D032 (D-032)\nPartner: CivicResilience NGO\nIntervention: Green Infrastructure (Urban) (Basic) [I07]\n\nSummary: Partner check-in completed. Severity rating (1–5): 1.\n\nKey observations:\n- community members reported informal payment requests. Estimated schedule impact: ~1 weeks.\n- Note: partner also reported 'no material delays' this month, which conflicts with the observed status.\n- Budget note: indicative cost pressure of ~1.9% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Strengthen controls; run spot checks; implement hotline and independent verification.\n\nNext steps:\n- Collect missing GPS-tagged photos and baseline survey forms."
+  },
+  {
+    "id": 42,
+    "source": "field_note_043.txt",
+    "text": "Field Note | 2023-06-25\nCountry: Belvaria | Region: Central\nDistrict: D037 (D-037)\nPartner: BlueRiver Implementers\nIntervention: Green Infrastructure (Urban) (Basic) [I07]\n\nSummary: Partner check-in completed. Severity rating (1–5): 5.\n\nKey observations:\n- materials delivered were below specification and had to be replaced. Estimated schedule impact: ~13 weeks.\n- Budget note: indicative cost pressure of ~21.8% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Increase QA/QC inspections; enforce hold points; replace non-performing subcontractors.\n\nNext steps:\n- Collect missing GPS-tagged photos and baseline survey forms."
+  },
+  {
+    "id": 43,
+    "source": "field_note_044.txt",
+    "text": "Field Note | 2024-07-21\nCountry: Azuria | Region: South\nDistrict: D045 (D-045)\nPartner: GreenWorks Alliance\nIntervention: Watershed Reforestation (Basic) [I04]\n\nSummary: Partner check-in completed. Severity rating (1–5): 4.\n\nKey observations:\n- environmental permitting is pending at the provincial office. Estimated schedule impact: ~9 weeks.\n- Budget note: indicative cost pressure of ~15.9% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Provide compliance support; maintain regulator touchpoints; prepare alternate alignments.\n\nNext steps:\n- Collect missing GPS-tagged photos and baseline survey forms."
+  },
+  {
+    "id": 44,
+    "source": "field_note_045.txt",
+    "text": "Field Note | 2023-05-21\nCountry: Azuria | Region: East\nDistrict: D072 (D-072)\nPartner: BlueRiver Implementers\nIntervention: Early Warning System Upgrade (Standard) [I05]\n\nSummary: Partner check-in completed. Severity rating (1–5): 3.\n\nContext note: Heavy rainfall events have become more disruptive this season, increasing site access issues.\n\nKey observations:\n- disbursement to the implementing partner is delayed. Estimated schedule impact: ~7 weeks.\n- Budget note: indicative cost pressure of ~9.2% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Align disbursement schedule; establish contingency buffer; accelerate approvals workflow.\n\nNext steps:\n- Escalate key bottlenecks to the national steering committee."
+  },
+  {
+    "id": 45,
+    "source": "field_note_046.txt",
+    "text": "Field Note | 2023-11-12\nCountry: Azuria | Region: East\nDistrict: D114 (D-114)\nPartner: RapidRelief Local\nIntervention: Watershed Reforestation (Basic) [I04]\n\nSummary: Partner check-in completed. Severity rating (1–5): 2.\n\nKey observations:\n- flooding disrupted access roads and halted work for several days. Estimated schedule impact: ~5 weeks.\n- Budget note: indicative cost pressure of ~2.8% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Build seasonal buffers; protect materials; adjust workplans to heat/flood calendars.\n\nNext steps:\n- Escalate key bottlenecks to the national steering committee."
+  },
+  {
+    "id": 46,
+    "source": "field_note_047.txt",
+    "text": "Field Note | 2024-07-21\nCountry: Belvaria | Region: East\nDistrict: D050 (D-050)\nPartner: RapidRelief Local\nIntervention: Early Warning System Upgrade (Standard) [I17]\n\nSummary: Partner check-in completed. Severity rating (1–5): 4.\n\nContext note: Heavy rainfall events have become more disruptive this season, increasing site access issues.\n\nKey observations:\n- rework was required due to poor drainage gradients. Estimated schedule impact: ~7 weeks.\n- Budget note: indicative cost pressure of ~10.1% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Increase QA/QC inspections; enforce hold points; replace non-performing subcontractors.\n\nNext steps:\n- Collect missing GPS-tagged photos and baseline survey forms."
+  },
+  {
+    "id": 47,
+    "source": "field_note_048.txt",
+    "text": "Field Note | 2024-10-13\nCountry: Belvaria | Region: South\nDistrict: D003 (D-003)\nPartner: BlueRiver Implementers\nIntervention: Cooling Centers & Outreach (Standard) [I11]\n\nSummary: Partner check-in completed. Severity rating (1–5): 4.\n\nKey observations:\n- participation in training sessions is lower than expected. Estimated schedule impact: ~8 weeks.\n- Budget note: indicative cost pressure of ~15.5% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Run targeted engagement; incorporate feedback; use trusted community intermediaries.\n\nNext steps:\n- Confirm revised workplan and milestones in writing."
+  },
+  {
+    "id": 48,
+    "source": "field_note_049.txt",
+    "text": "Field Note | 2023-07-09\nCountry: Cordania | Region: West\nDistrict: D066 (D-066)\nPartner: GreenWorks Alliance\nIntervention: Heat-Resilient Roofing Subsidy (Basic) [I10]\n\nSummary: Partner check-in completed. Severity rating (1–5): 4.\n\nContext note: Heavy rainfall events have become more disruptive this season, increasing site access issues.\n\nKey observations:\n- local leaders requested changes to design, delaying mobilization. Estimated schedule impact: ~11 weeks.\n- Budget note: indicative cost pressure of ~17.9% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Run targeted engagement; incorporate feedback; use trusted community intermediaries.\n\nNext steps:\n- Confirm revised workplan and milestones in writing."
+  },
+  {
+    "id": 49,
+    "source": "field_note_050.txt",
+    "text": "Field Note | 2023-12-03\nCountry: Belvaria | Region: East\nDistrict: D120 (D-120)\nPartner: Delta Engineering\nIntervention: Community Response Training (Enhanced) [I09]\n\nSummary: Partner check-in completed. Severity rating (1–5): 4.\n\nContext note: Heavy rainfall events have become more disruptive this season, increasing site access issues.\n\nKey observations:\n- field engineers require additional technical support. Estimated schedule impact: ~8 weeks.\n- Budget note: indicative cost pressure of ~8.1% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Add surge staffing; provide technical assistance; tighten reporting cadence.\n\nNext steps:\n- Schedule joint review with district authorities and partner."
+  },
+  {
+    "id": 50,
+    "source": "field_note_051.txt",
+    "text": "Field Note | 2023-04-02\nCountry: Cordania | Region: South\nDistrict: D032 (D-032)\nPartner: CommunityFirst\nIntervention: Heat-Resilient Roofing Subsidy (Basic) [I10]\n\nSummary: Partner check-in completed. Severity rating (1–5): 4.\n\nKey observations:\n- tender had to be re-issued after insufficient bids. Estimated schedule impact: ~8 weeks.\n- Budget note: indicative cost pressure of ~9.7% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Escalate procurement approvals; pre-qualify vendors; use framework contracts where feasible.\n\nNext steps:\n- Collect missing GPS-tagged photos and baseline survey forms."
+  },
+  {
+    "id": 51,
+    "source": "field_note_052.txt",
+    "text": "Field Note | 2023-08-20\nCountry: Azuria | Region: South\nDistrict: D019 (D-019)\nPartner: CommunityFirst\nIntervention: Green Infrastructure (Urban) (Basic) [I07]\n\nSummary: Partner check-in completed. Severity rating (1–5): 1.\n\nContext note: Heavy rainfall events have become more disruptive this season, increasing site access issues.\n\nKey observations:\n- local leaders requested changes to design, delaying mobilization. Estimated schedule impact: ~1 weeks.\n- Budget note: indicative cost pressure of ~0.0% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Run targeted engagement; incorporate feedback; use trusted community intermediaries.\n\nNext steps:\n- Schedule joint review with district authorities and partner."
+  },
+  {
+    "id": 52,
+    "source": "field_note_053.txt",
+    "text": "Field Note | 2023-09-17\nCountry: Belvaria | Region: North\nDistrict: D023 (D-023)\nPartner: SunBuild Initiative\nIntervention: Water Storage & Distribution (Standard) [I08]\n\nSummary: Partner check-in completed. Severity rating (1–5): 4.\n\nKey observations:\n- turnover in the partner’s project manager role affected continuity. Estimated schedule impact: ~7 weeks.\n- Budget note: indicative cost pressure of ~11.8% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Add surge staffing; provide technical assistance; tighten reporting cadence.\n\nNext steps:\n- Schedule joint review with district authorities and partner."
+  },
+  {
+    "id": 53,
+    "source": "field_note_054.txt",
+    "text": "Field Note | 2023-06-18\nCountry: Azuria | Region: South\nDistrict: D022 (D-022)\nPartner: BlueRiver Implementers\nIntervention: Water Storage & Distribution (Standard) [I08]\n\nSummary: Partner check-in completed. Severity rating (1–5): 2.\n\nKey observations:\n- community members reported informal payment requests. Estimated schedule impact: ~3 weeks.\n- Budget note: indicative cost pressure of ~8.5% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Strengthen controls; run spot checks; implement hotline and independent verification.\n\nNext steps:\n- Escalate key bottlenecks to the national steering committee."
+  },
+  {
+    "id": 54,
+    "source": "field_note_055.txt",
+    "text": "Field Note | 2023-11-12\nCountry: Azuria | Region: West\nDistrict: D017 (D-017)\nPartner: SunBuild Initiative\nIntervention: River Embankment Reinforcement (Standard) [I14]\n\nSummary: Partner check-in completed. Severity rating (1–5): 2.\n\nContext note: Recent heatwaves have been more frequent than last year, affecting work hours and community attendance.\n\nKey observations:\n- participation in training sessions is lower than expected. Estimated schedule impact: ~4 weeks.\n- Budget note: indicative cost pressure of ~5.8% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Run targeted engagement; incorporate feedback; use trusted community intermediaries.\n\nNext steps:\n- Schedule joint review with district authorities and partner."
+  },
+  {
+    "id": 55,
+    "source": "field_note_056.txt",
+    "text": "Field Note | 2024-04-07\nCountry: Azuria | Region: North\nDistrict: D068 (D-068)\nPartner: HydroBuild Co\nIntervention: Early Warning System Upgrade (Standard) [I05]\n\nSummary: Partner check-in completed. Severity rating (1–5): 3.\n\nContext note: Recent heatwaves have been more frequent than last year, affecting work hours and community attendance.\n\nKey observations:\n- procurement is delayed due to vendor bidding disputes. Estimated schedule impact: ~5 weeks.\n- Budget note: indicative cost pressure of ~6.0% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Escalate procurement approvals; pre-qualify vendors; use framework contracts where feasible.\n\nNext steps:\n- Schedule joint review with district authorities and partner."
+  },
+  {
+    "id": 56,
+    "source": "field_note_057.txt",
+    "text": "Field Note | 2023-01-22\nCountry: Azuria | Region: South\nDistrict: D117 (D-117)\nPartner: InfraTrust Consortium\nIntervention: Watershed Reforestation (Basic) [I16]\n\nSummary: Partner check-in completed. Severity rating (1–5): 4.\n\nKey observations:\n- critical components are back-ordered with the supplier. Estimated schedule impact: ~10 weeks.\n- Budget note: indicative cost pressure of ~21.7% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Diversify suppliers; lock in critical items early; use regional procurement hubs.\n\nNext steps:\n- Confirm revised workplan and milestones in writing."
+  },
+  {
+    "id": 57,
+    "source": "field_note_058.txt",
+    "text": "Field Note | 2023-02-26\nCountry: Cordania | Region: West\nDistrict: D007 (D-007)\nPartner: InfraTrust Consortium\nIntervention: Critical Facility Resilience (Enhanced) [I06]\n\nSummary: Partner check-in completed. Severity rating (1–5): 4.\n\nKey observations:\n- contractor workmanship failed the first quality inspection. Estimated schedule impact: ~9 weeks.\n- Budget note: indicative cost pressure of ~18.4% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Increase QA/QC inspections; enforce hold points; replace non-performing subcontractors.\n\nNext steps:\n- Collect missing GPS-tagged photos and baseline survey forms."
+  },
+  {
+    "id": 58,
+    "source": "field_note_059.txt",
+    "text": "Field Note | 2024-04-21\nCountry: Belvaria | Region: Central\nDistrict: D014 (D-014)\nPartner: InfraTrust Consortium\nIntervention: Water Storage & Distribution (Standard) [I08]\n\nSummary: Partner check-in completed. Severity rating (1–5): 1.\n\nKey observations:\n- contractor workmanship failed the first quality inspection. Estimated schedule impact: ~2 weeks.\n- Budget note: indicative cost pressure of ~3.8% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Increase QA/QC inspections; enforce hold points; replace non-performing subcontractors.\n\nNext steps:\n- Schedule joint review with district authorities and partner."
+  },
+  {
+    "id": 59,
+    "source": "field_note_060.txt",
+    "text": "Field Note | 2023-10-15\nCountry: Belvaria | Region: East\nDistrict: D076 (D-076)\nPartner: CivicResilience NGO\nIntervention: Water Storage & Distribution (Standard) [I08]\n\nSummary: Partner check-in completed. Severity rating (1–5): 3.\n\nKey observations:\n- turnover in the partner’s project manager role affected continuity. Estimated schedule impact: ~5 weeks.\n- rework was required due to poor drainage gradients.\n- Budget note: indicative cost pressure of ~4.9% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Add surge staffing; provide technical assistance; tighten reporting cadence.\n- Increase QA/QC inspections; enforce hold points; replace non-performing subcontractors.\n\nNext steps:\n- Escalate key bottlenecks to the national steering committee."
+  },
+  {
+    "id": 60,
+    "source": "field_note_061.txt",
+    "text": "Field Note | 2023-09-24\nCountry: Cordania | Region: Central\nDistrict: D011 (D-011)\nPartner: Delta Engineering\nIntervention: Community Response Training (Enhanced) [I09]\n\nSummary: Partner check-in completed. Severity rating (1–5): 1.\n\nKey observations:\n- budget reallocation approvals are pending. Estimated schedule impact: ~2 weeks.\n- Budget note: indicative cost pressure of ~10.5% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Align disbursement schedule; establish contingency buffer; accelerate approvals workflow.\n\nNext steps:\n- Escalate key bottlenecks to the national steering committee."
+  },
+  {
+    "id": 61,
+    "source": "field_note_062.txt",
+    "text": "Field Note | 2023-04-16\nCountry: Cordania | Region: Central\nDistrict: D011 (D-011)\nPartner: CivicResilience NGO\nIntervention: Watershed Reforestation (Basic) [I04]\n\nSummary: Partner check-in completed. Severity rating (1–5): 5.\n\nContext note: Recent heatwaves have been more frequent than last year, affecting work hours and community attendance.\n\nKey observations:\n- field engineers require additional technical support. Estimated schedule impact: ~11 weeks.\n- Budget note: indicative cost pressure of ~15.6% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Add surge staffing; provide technical assistance; tighten reporting cadence.\n\nNext steps:\n- Collect missing GPS-tagged photos and baseline survey forms."
+  },
+  {
+    "id": 62,
+    "source": "field_note_063.txt",
+    "text": "Field Note | 2024-02-11\nCountry: Cordania | Region: South\nDistrict: D093 (D-093)\nPartner: HydroBuild Co\nIntervention: Reflective Road Surface (Enhanced) [I12]\n\nSummary: Partner check-in completed. Severity rating (1–5): 4.\n\nKey observations:\n- cement deliveries are delayed due to regional shortages. Estimated schedule impact: ~8 weeks.\n- disbursement to the implementing partner is delayed.\n- Budget note: indicative cost pressure of ~17.3% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Diversify suppliers; lock in critical items early; use regional procurement hubs.\n- Align disbursement schedule; establish contingency buffer; accelerate approvals workflow.\n\nNext steps:\n- Confirm revised workplan and milestones in writing."
+  },
+  {
+    "id": 63,
+    "source": "field_note_064.txt",
+    "text": "Field Note | 2024-03-17\nCountry: Belvaria | Region: Central\nDistrict: D113 (D-113)\nPartner: CommunityFirst\nIntervention: Early Warning System Upgrade (Standard) [I05]\n\nSummary: Partner check-in completed. Severity rating (1–5): 3.\n\nKey observations:\n- flooding disrupted access roads and halted work for several days. Estimated schedule impact: ~4 weeks.\n- Budget note: indicative cost pressure of ~13.5% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Build seasonal buffers; protect materials; adjust workplans to heat/flood calendars.\n\nNext steps:\n- Schedule joint review with district authorities and partner."
+  },
+  {
+    "id": 64,
+    "source": "field_note_065.txt",
+    "text": "Field Note | 2023-10-15\nCountry: Azuria | Region: South\nDistrict: D045 (D-045)\nPartner: InfraTrust Consortium\nIntervention: Cooling Centers & Outreach (Standard) [I11]\n\nSummary: Partner check-in completed. Severity rating (1–5): 3.\n\nKey observations:\n- right-of-way approvals are incomplete for the planned alignment. Estimated schedule impact: ~6 weeks.\n- Budget note: indicative cost pressure of ~17.1% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Provide compliance support; maintain regulator touchpoints; prepare alternate alignments.\n\nNext steps:\n- Collect missing GPS-tagged photos and baseline survey forms."
+  },
+  {
+    "id": 65,
+    "source": "field_note_066.txt",
+    "text": "Field Note | 2024-10-06\nCountry: Belvaria | Region: North\nDistrict: D088 (D-088)\nPartner: GreenWorks Alliance\nIntervention: Community Response Training (Enhanced) [I09]\n\nSummary: Partner check-in completed. Severity rating (1–5): 2.\n\nContext note: Recent heatwaves have been more frequent than last year, affecting work hours and community attendance.\n\nKey observations:\n- budget reallocation approvals are pending. Estimated schedule impact: ~3 weeks.\n- Budget note: indicative cost pressure of ~9.5% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Align disbursement schedule; establish contingency buffer; accelerate approvals workflow.\n\nNext steps:\n- Escalate key bottlenecks to the national steering committee."
+  },
+  {
+    "id": 66,
+    "source": "field_note_067.txt",
+    "text": "Field Note | 2023-06-04\nCountry: Azuria | Region: East\nDistrict: D038 (D-038)\nPartner: GreenWorks Alliance\nIntervention: Green Infrastructure (Urban) (Basic) [I07]\n\nSummary: Partner check-in completed. Severity rating (1–5): 4.\n\nContext note: Recent heatwaves have been more frequent than last year, affecting work hours and community attendance.\n\nKey observations:\n- rework was required due to poor drainage gradients. Estimated schedule impact: ~9 weeks.\n- Budget note: indicative cost pressure of ~17.5% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Increase QA/QC inspections; enforce hold points; replace non-performing subcontractors.\n\nNext steps:\n- Schedule joint review with district authorities and partner."
+  },
+  {
+    "id": 67,
+    "source": "field_note_068.txt",
+    "text": "Field Note | 2023-11-05\nCountry: Belvaria | Region: North\nDistrict: D095 (D-095)\nPartner: GreenWorks Alliance\nIntervention: Water Storage & Distribution (Standard) [I08]\n\nSummary: Partner check-in completed. Severity rating (1–5): 3.\n\nKey observations:\n- GPS-tagged photos are missing for several sites. Estimated schedule impact: ~5 weeks.\n- Budget note: indicative cost pressure of ~14.5% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Standardize indicators; audit data capture; implement validation checks.\n\nNext steps:\n- Escalate key bottlenecks to the national steering committee."
+  },
+  {
+    "id": 68,
+    "source": "field_note_069.txt",
+    "text": "Field Note | 2023-12-03\nCountry: Belvaria | Region: East\nDistrict: D076 (D-076)\nPartner: SunBuild Initiative\nIntervention: Watershed Reforestation (Basic) [I16]\n\nSummary: Partner check-in completed. Severity rating (1–5): 4.\n\nKey observations:\n- materials delivered were below specification and had to be replaced. Estimated schedule impact: ~10 weeks.\n- critical components are back-ordered with the supplier.\n- Budget note: indicative cost pressure of ~9.5% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Increase QA/QC inspections; enforce hold points; replace non-performing subcontractors.\n- Diversify suppliers; lock in critical items early; use regional procurement hubs.\n\nNext steps:\n- Schedule joint review with district authorities and partner."
+  },
+  {
+    "id": 69,
+    "source": "field_note_070.txt",
+    "text": "Field Note | 2023-10-22\nCountry: Belvaria | Region: North\nDistrict: D088 (D-088)\nPartner: HydroBuild Co\nIntervention: Community Response Training (Enhanced) [I09]\n\nSummary: Partner check-in completed. Severity rating (1–5): 2.\n\nKey observations:\n- a heatwave reduced labor productivity and shifted work hours. Estimated schedule impact: ~3 weeks.\n- Budget note: indicative cost pressure of ~12.3% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Build seasonal buffers; protect materials; adjust workplans to heat/flood calendars.\n\nNext steps:\n- Collect missing GPS-tagged photos and baseline survey forms."
+  },
+  {
+    "id": 70,
+    "source": "field_note_071.txt",
+    "text": "Field Note | 2023-08-20\nCountry: Azuria | Region: Central\nDistrict: D059 (D-059)\nPartner: HeatSafe Partners\nIntervention: Flood Shelter Retrofit (Enhanced) [I03]\n\nSummary: Partner check-in completed. Severity rating (1–5): 5.\n\nKey observations:\n- materials delivered were below specification and had to be replaced. Estimated schedule impact: ~12 weeks.\n- disbursement to the implementing partner is delayed.\n- Budget note: indicative cost pressure of ~17.4% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Increase QA/QC inspections; enforce hold points; replace non-performing subcontractors.\n- Align disbursement schedule; establish contingency buffer; accelerate approvals workflow.\n\nNext steps:\n- Schedule joint review with district authorities and partner."
+  },
+  {
+    "id": 71,
+    "source": "field_note_072.txt",
+    "text": "Field Note | 2024-05-12\nCountry: Azuria | Region: Central\nDistrict: D008 (D-008)\nPartner: HydroBuild Co\nIntervention: Early Warning System Upgrade (Standard) [I05]\n\nSummary: Partner check-in completed. Severity rating (1–5): 4.\n\nContext note: Recent heatwaves have been more frequent than last year, affecting work hours and community attendance.\n\nKey observations:\n- community members reported informal payment requests. Estimated schedule impact: ~8 weeks.\n- rework was required due to poor drainage gradients.\n- Budget note: indicative cost pressure of ~16.6% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Strengthen controls; run spot checks; implement hotline and independent verification.\n- Increase QA/QC inspections; enforce hold points; replace non-performing subcontractors.\n\nNext steps:\n- Collect missing GPS-tagged photos and baseline survey forms."
+  },
+  {
+    "id": 72,
+    "source": "field_note_073.txt",
+    "text": "Field Note | 2024-02-11\nCountry: Belvaria | Region: Central\nDistrict: D057 (D-057)\nPartner: HeatSafe Partners\nIntervention: Green Infrastructure (Urban) (Basic) [I07]\n\nSummary: Partner check-in completed. Severity rating (1–5): 2.\n\nContext note: Heavy rainfall events have become more disruptive this season, increasing site access issues.\n\nKey observations:\n- cashflow constraints are limiting contractor advance payments. Estimated schedule impact: ~2 weeks.\n- Budget note: indicative cost pressure of ~6.2% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Align disbursement schedule; establish contingency buffer; accelerate approvals workflow.\n\nNext steps:\n- Confirm revised workplan and milestones in writing."
+  },
+  {
+    "id": 73,
+    "source": "field_note_074.txt",
+    "text": "Field Note | 2024-09-29\nCountry: Belvaria | Region: South\nDistrict: D096 (D-096)\nPartner: GreenWorks Alliance\nIntervention: Heat-Resilient Roofing Subsidy (Basic) [I10]\n\nSummary: Partner check-in completed. Severity rating (1–5): 2.\n\nKey observations:\n- local leaders requested changes to design, delaying mobilization. Estimated schedule impact: ~3 weeks.\n- monitoring data is incomplete for the last reporting cycle.\n- Budget note: indicative cost pressure of ~6.9% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Run targeted engagement; incorporate feedback; use trusted community intermediaries.\n- Standardize indicators; audit data capture; implement validation checks.\n\nNext steps:\n- Escalate key bottlenecks to the national steering committee."
+  },
+  {
+    "id": 74,
+    "source": "field_note_075.txt",
+    "text": "Field Note | 2024-08-25\nCountry: Belvaria | Region: North\nDistrict: D100 (D-100)\nPartner: HydroBuild Co\nIntervention: Watershed Reforestation (Basic) [I04]\n\nSummary: Partner check-in completed. Severity rating (1–5): 2.\n\nContext note: Recent heatwaves have been more frequent than last year, affecting work hours and community attendance.\n\nKey observations:\n- a heatwave reduced labor productivity and shifted work hours. Estimated schedule impact: ~4 weeks.\n- Note: partner also reported 'no material delays' this month, which conflicts with the observed status.\n- Budget note: indicative cost pressure of ~5.8% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Build seasonal buffers; protect materials; adjust workplans to heat/flood calendars.\n\nNext steps:\n- Schedule joint review with district authorities and partner."
+  },
+  {
+    "id": 75,
+    "source": "field_note_076.txt",
+    "text": "Field Note | 2023-11-12\nCountry: Belvaria | Region: East\nDistrict: D041 (D-041)\nPartner: SunBuild Initiative\nIntervention: Drainage Rehabilitation (Basic) [I01]\n\nSummary: Partner check-in completed. Severity rating (1–5): 4.\n\nKey observations:\n- customs clearance for materials is taking longer than planned. Estimated schedule impact: ~9 weeks.\n- Budget note: indicative cost pressure of ~15.6% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Escalate procurement approvals; pre-qualify vendors; use framework contracts where feasible.\n\nNext steps:\n- Confirm revised workplan and milestones in writing."
+  },
+  {
+    "id": 76,
+    "source": "field_note_077.txt",
+    "text": "Field Note | 2024-10-06\nCountry: Cordania | Region: North\nDistrict: D091 (D-091)\nPartner: BlueRiver Implementers\nIntervention: Heat-Resilient Roofing Subsidy (Basic) [I10]\n\nSummary: Partner check-in completed. Severity rating (1–5): 2.\n\nKey observations:\n- contractor workmanship failed the first quality inspection. Estimated schedule impact: ~3 weeks.\n- Budget note: indicative cost pressure of ~8.1% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Increase QA/QC inspections; enforce hold points; replace non-performing subcontractors.\n\nNext steps:\n- Collect missing GPS-tagged photos and baseline survey forms."
+  },
+  {
+    "id": 77,
+    "source": "field_note_078.txt",
+    "text": "Field Note | 2023-10-22\nCountry: Cordania | Region: West\nDistrict: D075 (D-075)\nPartner: InfraTrust Consortium\nIntervention: River Embankment Reinforcement (Standard) [I02]\n\nSummary: Partner check-in completed. Severity rating (1–5): 2.\n\nKey observations:\n- budget reallocation approvals are pending. Estimated schedule impact: ~5 weeks.\n- Budget note: indicative cost pressure of ~7.8% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Align disbursement schedule; establish contingency buffer; accelerate approvals workflow.\n\nNext steps:\n- Escalate key bottlenecks to the national steering committee."
+  },
+  {
+    "id": 78,
+    "source": "field_note_079.txt",
+    "text": "Field Note | 2023-10-29\nCountry: Belvaria | Region: East\nDistrict: D105 (D-105)\nPartner: Delta Engineering\nIntervention: Early Warning System Upgrade (Standard) [I17]\n\nSummary: Partner check-in completed. Severity rating (1–5): 3.\n\nKey observations:\n- contractor workmanship failed the first quality inspection. Estimated schedule impact: ~3 weeks.\n- Budget note: indicative cost pressure of ~6.5% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Increase QA/QC inspections; enforce hold points; replace non-performing subcontractors.\n\nNext steps:\n- Confirm revised workplan and milestones in writing."
+  },
+  {
+    "id": 79,
+    "source": "field_note_080.txt",
+    "text": "Field Note | 2024-07-21\nCountry: Belvaria | Region: South\nDistrict: D096 (D-096)\nPartner: SunBuild Initiative\nIntervention: Water Storage & Distribution (Standard) [I08]\n\nSummary: Partner check-in completed. Severity rating (1–5): 4.\n\nKey observations:\n- local leaders requested changes to design, delaying mobilization. Estimated schedule impact: ~7 weeks.\n- Budget note: indicative cost pressure of ~13.8% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Run targeted engagement; incorporate feedback; use trusted community intermediaries.\n\nNext steps:\n- Collect missing GPS-tagged photos and baseline survey forms."
+  },
+  {
+    "id": 80,
+    "source": "field_note_081.txt",
+    "text": "Field Note | 2023-01-15\nCountry: Belvaria | Region: East\nDistrict: D109 (D-109)\nPartner: CommunityFirst\nIntervention: Community Response Training (Enhanced) [I09]\n\nSummary: Partner check-in completed. Severity rating (1–5): 3.\n\nContext note: Heavy rainfall events have become more disruptive this season, increasing site access issues.\n\nKey observations:\n- heavy rainfall damaged stored materials on-site. Estimated schedule impact: ~7 weeks.\n- Budget note: indicative cost pressure of ~7.6% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Build seasonal buffers; protect materials; adjust workplans to heat/flood calendars.\n\nNext steps:\n- Collect missing GPS-tagged photos and baseline survey forms."
+  },
+  {
+    "id": 81,
+    "source": "field_note_082.txt",
+    "text": "Field Note | 2024-07-14\nCountry: Belvaria | Region: South\nDistrict: D097 (D-097)\nPartner: SunBuild Initiative\nIntervention: Drainage Rehabilitation (Basic) [I13]\n\nSummary: Partner check-in completed. Severity rating (1–5): 3.\n\nContext note: Recent heatwaves have been more frequent than last year, affecting work hours and community attendance.\n\nKey observations:\n- participation in training sessions is lower than expected. Estimated schedule impact: ~5 weeks.\n- anomalies were detected in invoice amounts compared to market rates.\n- Budget note: indicative cost pressure of ~12.5% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Run targeted engagement; incorporate feedback; use trusted community intermediaries.\n- Strengthen controls; run spot checks; implement hotline and independent verification.\n\nNext steps:\n- Schedule joint review with district authorities and partner."
+  },
+  {
+    "id": 82,
+    "source": "field_note_083.txt",
+    "text": "Field Note | 2023-03-26\nCountry: Azuria | Region: South\nDistrict: D004 (D-004)\nPartner: CommunityFirst\nIntervention: River Embankment Reinforcement (Standard) [I14]\n\nSummary: Partner check-in completed. Severity rating (1–5): 1.\n\nKey observations:\n- contractor workmanship failed the first quality inspection. Estimated schedule impact: ~3 weeks.\n- Budget note: indicative cost pressure of ~2.5% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Increase QA/QC inspections; enforce hold points; replace non-performing subcontractors.\n\nNext steps:\n- Escalate key bottlenecks to the national steering committee."
+  },
+  {
+    "id": 83,
+    "source": "field_note_084.txt",
+    "text": "Field Note | 2024-06-23\nCountry: Azuria | Region: South\nDistrict: D024 (D-024)\nPartner: RapidRelief Local\nIntervention: Watershed Reforestation (Basic) [I16]\n\nSummary: Partner check-in completed. Severity rating (1–5): 3.\n\nContext note: Heavy rainfall events have become more disruptive this season, increasing site access issues.\n\nKey observations:\n- GPS-tagged photos are missing for several sites. Estimated schedule impact: ~8 weeks.\n- Budget note: indicative cost pressure of ~15.6% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Standardize indicators; audit data capture; implement validation checks.\n\nNext steps:\n- Confirm revised workplan and milestones in writing."
+  },
+  {
+    "id": 84,
+    "source": "field_note_085.txt",
+    "text": "Field Note | 2024-01-07\nCountry: Belvaria | Region: West\nDistrict: D021 (D-021)\nPartner: RapidRelief Local\nIntervention: Heat-Resilient Roofing Subsidy (Basic) [I10]\n\nSummary: Partner check-in completed. Severity rating (1–5): 2.\n\nContext note: Recent heatwaves have been more frequent than last year, affecting work hours and community attendance.\n\nKey observations:\n- community meetings revealed resistance to the proposed site. Estimated schedule impact: ~3 weeks.\n- Budget note: indicative cost pressure of ~8.3% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Run targeted engagement; incorporate feedback; use trusted community intermediaries.\n\nNext steps:\n- Schedule joint review with district authorities and partner."
+  },
+  {
+    "id": 85,
+    "source": "field_note_086.txt",
+    "text": "Field Note | 2023-01-22\nCountry: Belvaria | Region: East\nDistrict: D050 (D-050)\nPartner: GreenWorks Alliance\nIntervention: Cooling Centers & Outreach (Standard) [I11]\n\nSummary: Partner check-in completed. Severity rating (1–5): 5.\n\nKey observations:\n- community meetings revealed resistance to the proposed site. Estimated schedule impact: ~11 weeks.\n- Budget note: indicative cost pressure of ~23.5% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Run targeted engagement; incorporate feedback; use trusted community intermediaries.\n\nNext steps:\n- Confirm revised workplan and milestones in writing."
+  },
+  {
+    "id": 86,
+    "source": "field_note_087.txt",
+    "text": "Field Note | 2024-05-05\nCountry: Cordania | Region: North\nDistrict: D078 (D-078)\nPartner: SunBuild Initiative\nIntervention: Community Response Training (Enhanced) [I09]\n\nSummary: Partner check-in completed. Severity rating (1–5): 3.\n\nContext note: Recent heatwaves have been more frequent than last year, affecting work hours and community attendance.\n\nKey observations:\n- GPS-tagged photos are missing for several sites. Estimated schedule impact: ~6 weeks.\n- Note: partner also reported 'no material delays' this month, which conflicts with the observed status.\n- Budget note: indicative cost pressure of ~14.2% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Standardize indicators; audit data capture; implement validation checks.\n\nNext steps:\n- Escalate key bottlenecks to the national steering committee."
+  },
+  {
+    "id": 87,
+    "source": "field_note_088.txt",
+    "text": "Field Note | 2024-08-11\nCountry: Belvaria | Region: Central\nDistrict: D047 (D-047)\nPartner: Delta Engineering\nIntervention: Green Infrastructure (Urban) (Basic) [I07]\n\nSummary: Partner check-in completed. Severity rating (1–5): 4.\n\nKey observations:\n- participation in training sessions is lower than expected. Estimated schedule impact: ~9 weeks.\n- Budget note: indicative cost pressure of ~15.9% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Run targeted engagement; incorporate feedback; use trusted community intermediaries.\n\nNext steps:\n- Collect missing GPS-tagged photos and baseline survey forms."
+  },
+  {
+    "id": 88,
+    "source": "field_note_089.txt",
+    "text": "Field Note | 2024-03-03\nCountry: Belvaria | Region: North\nDistrict: D015 (D-015)\nPartner: BlueRiver Implementers\nIntervention: Community Response Training (Enhanced) [I09]\n\nSummary: Partner check-in completed. Severity rating (1–5): 4.\n\nKey observations:\n- contractor workmanship failed the first quality inspection. Estimated schedule impact: ~9 weeks.\n- Budget note: indicative cost pressure of ~16.3% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Increase QA/QC inspections; enforce hold points; replace non-performing subcontractors.\n\nNext steps:\n- Collect missing GPS-tagged photos and baseline survey forms."
+  },
+  {
+    "id": 89,
+    "source": "field_note_090.txt",
+    "text": "Field Note | 2024-07-28\nCountry: Azuria | Region: West\nDistrict: D040 (D-040)\nPartner: BlueRiver Implementers\nIntervention: Reflective Road Surface (Enhanced) [I12]\n\nSummary: Partner check-in completed. Severity rating (1–5): 2.\n\nKey observations:\n- contractor workmanship failed the first quality inspection. Estimated schedule impact: ~5 weeks.\n- critical components are back-ordered with the supplier.\n- Budget note: indicative cost pressure of ~9.9% versus plan (not yet approved).\n\nMitigation actions proposed:\n- Increase QA/QC inspections; enforce hold points; replace non-performing subcontractors.\n- Diversify suppliers; lock in critical items early; use regional procurement hubs.\n\nNext steps:\n- Schedule joint review with district authorities and partner."
+  }
+]
